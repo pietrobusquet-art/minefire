@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Fortfire",
+  "description": "Jogo 3D estilo Fortnite Battle Royale com Lobby interativo, Vestiário, Loja, Passe de Batalha, Configurações completas e Ilha 3D jogável com construção.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
